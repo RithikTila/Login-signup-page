@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+body {
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("https://images.unsplash.com/photo-1600431521340-491eca880813?q=80&w=1974&auto=format&fit=crop");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+.container {
+  position: relative;
+  z-index: 2;
+}
+.container {
+  position: relative;
+  z-index: 2;
+}
+.container {
+  position: relative;
+  z-index: 2;
+  width: 350px;
+}
+.form-box {
+  background: rgba(255, 255, 255, 0.7);
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(255, 182, 193, 0.4);
+  position: relative;
+}
+.form-box::before {
+  content: "🎀";
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 28px;
+}
+.button-box {
+  display: flex;
+  position: relative;
+  margin-bottom: 20px;
+  background: #ffd1dc;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.button-box button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-weight: bold;
+  color: #555;
+  z-index: 1;
+}
+#slider {
+  position: absolute;
+  width: 50%;
+  height: 100%;
+  background: #ffb6c1;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+.form {
+  display: none;
+  flex-direction: column;
+}
+.form.active {
+  display: flex;
+}
+.form h2 {
+  text-align: center;
+  color: #ff6f91;
+  margin-bottom: 15px;
+}
+.form input {
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 20px;
+  border: 1px solid #ffc0cb;
+  background: #fff;
+  outline: none;
+}
+.form button {
+  margin-top: 10px;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #ffb6c1, #ffc0cb);
+  color: #444;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.form button:hover {
+  background: linear-gradient(135deg, #ffd1dc, #ffb6c1);
+  transform: scale(1.05);
+}
+.error {
+  color: #ff4d6d;
+  font-size: 13px;
+  text-align: center;
+  margin-top: 5px;
+}
+@media (max-width: 400px) {
+  .container {
+    width: 90%;
+  }
+}
